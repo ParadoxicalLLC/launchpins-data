@@ -1,11 +1,6 @@
 {
-  "updated": "2026-12-07T11:06:48Z",
+  "updated": "2026-12-08T11:05:55Z",
   "launches": {
-    "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c": {
-      "heading": 180,
-      "name": "Falcon 9 Block 5 | OneWeb 21",
-      "source": "Next Spaceflight"
-    },
     "8fca9e92-5fe8-405e-8713-a4c9ccff9c95": {
       "heading": 225,
       "name": "Falcon 9 Block 5 | NROL-53",
