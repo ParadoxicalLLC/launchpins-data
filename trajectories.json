@@ -1,11 +1,6 @@
 {
-  "updated": "2026-12-16T11:05:51Z",
+  "updated": "2026-12-17T11:06:10Z",
   "launches": {
-    "05ffd064-8ad7-417e-a36c-905f046c602f": {
-      "heading": 135,
-      "name": "Falcon 9 Block 5 | USSF-491",
-      "source": "Next Spaceflight"
-    },
     "9b9db235-8ffb-4569-b09b-0e852ad231a0": {
       "heading": 45,
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
