@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:06:34Z",
+  "updated": "2026-12-24T11:06:26Z",
   "launches": {
     "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
       "heading": 155,
@@ -9,6 +9,11 @@
     "935c53f8-218c-425f-9644-6d083e9aa2fc": {
       "heading": 155,
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "source": "Next Spaceflight"
+    },
+    "0825dab9-0f0f-4855-818e-3e88038d5799": {
+      "heading": 133,
+      "name": "Falcon 9 Block 5 | USSF-494",
       "source": "Next Spaceflight"
     }
   }
